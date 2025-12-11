@@ -12,3 +12,4 @@ C:\Users\fabio\Desktop\Csharp Microsoft\CsharpProjects\TestProject\obj\Debug\net
 C:\Users\fabio\Desktop\Csharp Microsoft\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.pdb
 C:\Users\fabio\Desktop\Csharp Microsoft\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.genruntimeconfig.cache
 C:\Users\fabio\Desktop\Csharp Microsoft\CsharpProjects\TestProject\obj\Debug\net10.0\ref\TestProject.dll
+C:\Users\fabio\Desktop\Csharp Microsoft\CsharpProjects\TestProject\obj\Debug\net10.0\TestProject.sourcelink.json
